@@ -1,0 +1,32 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"webtoolsmanager-desc": "ہک MediaWiki توسیع جیڑھی وکیاں کیتے ویب اوزار انتظام کیتے تعاملی UI ݙیندی ہے، جیویں Open Graph، تجزیات وغیرہ۔",
+	"webtoolsmanager-error-nopermission": "{{GENDER:$1|تساں}} کوں ایں ورقے تائیں رسائی دی اجازت کائنی۔",
+	"webtoolsmanager-specialpage-link": "WebTools منتظم",
+	"webtoolsmanager-specialpage-title": "WebTools منتظم",
+	"webtoolsmanager-analytics": "تجزیات",
+	"webtoolsmanager-form-help-example": "مثال دے طور تے: $1",
+	"webtoolsmanager-form-analytics-google-id": "Google Analytics ID",
+	"webtoolsmanager-form-analytics-google-id-help": "ایں ٹریکنگ منصوبے دی ID۔ Google Analytics بالکل نہ ورتݨ کیتے خالی چھوڑو۔",
+	"webtoolsmanager-form-analytics-google-id-badformat": "ݙتی ڳئی ID غلط شکل وچ ہے۔ مہربانی کر کے درست Google Analytics ID ورتو",
+	"webtoolsmanager-form-analytics-google-anonymizeip": "IP پتے گمنام کرو",
+	"webtoolsmanager-form-analytics-exclude-titles": "عنواناں کوں ٹریکنگ توں خارج کرو",
+	"webtoolsmanager-opengraph": "Open Graph",
+	"webtoolsmanager-form-opengraph-activate": "open graph میٹا ٹیگز فعال کرو",
+	"webtoolsmanager-form-opengraph-fallbackOnLogo": "وکی لوگو تے واپس ونڄو",
+	"webtoolsmanager-form-opengraph-fallbackOnLogo-help": "جے مضمون وچ کوئی تصویر نہ ملے، `image` میٹا ٹیگ کیتے وکی لوگو تے واپس ونڄو",
+	"webtoolsmanager-form-opengraph-description": "وکی تفصیل",
+	"webtoolsmanager-form-opengraph-description-help": "تفصیل جیڑھی مرکزی ورقے کیتے خلاصہ ٹیگز وچ نظر آسی، تے ہر اوں ورقے کیتے جیندی اپݨی کوئی خلاصہ کائنی۔ تفصیل نہ ہووݨ کیتے خالی چھوڑو۔",
+	"webtoolsmanager-form-opengraph-facebook-appid": "Facebook App ID",
+	"webtoolsmanager-form-opengraph-facebook-appid-help": "چھوڑݨ کیتے خالی چھوڑو۔",
+	"webtoolsmanager-form-opengraph-twitter-site": "وکی کیتے ٹویٹر ہینڈل",
+	"webtoolsmanager-form-opengraph-twitter-site-help": "چھوڑݨ کیتے خالی چھوڑو۔",
+	"webtoolsmanager-form-opengraph-twitter-creator": "وکی دے بݨاوݨ آلے یا مالک کیتے ٹویٹر ہینڈل",
+	"webtoolsmanager-form-opengraph-twitter-creator-help": "چھوڑݨ کیتے خالی چھوڑو۔",
+	"action-webtoolsmanagement": "ویب اوزار سنبھالو",
+	"right-webtoolsmanagement": "ویب اوزار سنبھالو"
+}
